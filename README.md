@@ -1,15 +1,15 @@
 ## 👋 Hi, I'm Hoang
 
-💻 Software Developer | IT Student  
+💻 Software Developer
 
 ### 🛠️ Technical Skills
 - **Languages:** JavaScript, Typescript, Java, Python  
-- **Frontend:** HTML, CSS, Bootstrap, Tailwind CSS, Vue, React, Next  
+- **Frontend:** HTML, CSS, Tailwind CSS, React, Next  
 - **Backend:** NodeJS, Spring Boot, Flask  
-- **Databases:** MySQL, Firebase, MongoDB  
+- **Databases:** MySQL, PostgreSQL, Firebase, MongoDB  
 - **Tools:** Git, Postman, Docker  
 
 ### 🌐 Languages
-- **English:** Basic communication
+- **English:** 600 TOEIC
 
 📫 Feel free to connect with me!
