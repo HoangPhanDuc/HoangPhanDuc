@@ -3,13 +3,13 @@
 💻 Software Developer
 
 ### 🛠️ Technical Skills
-- **Languages:** JavaScript, Typescript, Java, Python  
-- **Frontend:** HTML, CSS, Tailwind CSS, React, Next  
-- **Backend:** NodeJS, Spring Boot, Flask  
-- **Databases:** MySQL, PostgreSQL, Firebase, MongoDB  
-- **Tools:** Git, Postman, Docker  
+- **Languages:** JavaScript, Typescript, Java, Go  
+- **Frontend & Mobile:** React, Next.js, React Native (Expo), Vue.js, Tailwind CSS
+- **Backend:** Node.js (NestJS, Express), Prisma, TypeORM, Sequelize, Go (Gin), Spring Boot
+- **Databases:** PostgreSQL, MySQL, MongoDB  
+- **DevOps & Tools:** Docker, Nginx, PM2, GitHub Actions, Swagger, Git, Postman
 
 ### 🌐 Languages
-- **English:** 600 TOEIC
+- **English:** 510 TOEIC
 
 📫 Feel free to connect with me!
